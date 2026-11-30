@@ -1,1 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Browse Notes</title>
+</head>
+<body>
+  <h1>Browse Notes</h1>
+  <button id="maths-button">Show Maths notes</button>
+  <ul id="maths-notes" hidden>
+    <li>Integration by substitution</li>
+    <li>Complex numbers</li>
+  </ul>
 
+  <script>
+    document.getElementById("maths-button").onclick = function () {
+      document.getElementById("maths-notes").hidden = false;
+    };
+  </script>
+</body>
+</html>
